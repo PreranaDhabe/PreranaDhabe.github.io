@@ -1,0 +1,152 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prerana Dhabe | Portfolio</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;background:#0b1020;color:#f5f5fa;line-height:1.7}
+.container{width:88%;max-width:1100px;margin:auto}
+nav{display:flex;justify-content:space-between;align-items:center;padding:25px 0}
+.logo{font-size:23px;font-weight:bold;color:#a99aff}
+nav a{color:#ddd;text-decoration:none;margin-left:20px;font-size:14px}
+nav a:hover{color:#a99aff}
+.hero{padding:110px 0 90px;max-width:800px}
+.tag{color:#71dfc9;text-transform:uppercase;letter-spacing:3px;font-size:12px}
+h1{font-size:clamp(45px,8vw,76px);line-height:1.12;margin:20px 0}
+h1 span{color:#a99aff}
+.hero p,.description{color:#aab3c8;font-size:17px;max-width:700px}
+.btn{display:inline-block;margin-top:25px;margin-right:12px;padding:12px 22px;border-radius:8px;background:#a99aff;color:#101020;text-decoration:none;font-weight:bold}
+.btn.secondary{background:transparent;color:white;border:1px solid #555}
+section{padding:65px 0}
+h2{font-size:30px;margin-bottom:12px}
+.subtitle{color:#aab3c8;margin-bottom:28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.card{background:#141d33;border:1px solid #29334c;padding:25px;border-radius:13px}
+.card h3{margin:10px 0}
+.card p{color:#aab3c8;font-size:14px}
+.label{color:#71dfc9;font-size:12px;text-transform:uppercase;letter-spacing:1px}
+.skills{display:flex;flex-wrap:wrap;gap:12px}
+.skill{padding:9px 16px;border:1px solid #39415b;border-radius:30px;color:#ddd;font-size:14px}
+.timeline{border-left:2px solid #a99aff;padding-left:22px;display:grid;gap:28px}
+.timeline p{color:#aab3c8}
+.contact{background:#171d37;padding:35px;border-radius:15px}
+footer{text-align:center;padding:30px;color:#8993aa;border-top:1px solid #29334c}
+@media(max-width:650px){nav{align-items:flex-start;gap:15px;flex-direction:column}nav a{margin:0 12px 0 0}.hero{padding:75px 0}}
+</style>
+</head>
+<body>
+<div class="container">
+<nav>
+<div class="logo">PRERANA.</div>
+<div>
+<a href="#about">About</a>
+<a href="#projects">Projects</a>
+<a href="#experience">Experience</a>
+<a href="#contact">Contact</a>
+</div>
+</nav>
+
+<header class="hero">
+<div class="tag">Computer Engineering · Creativity · Entrepreneurship</div>
+<h1>Hi, I'm <span>Prerana.</span><br>I turn ideas into action.</h1>
+<p>An entrepreneurial-minded engineering student passionate about technology, storytelling, leadership and building meaningful solutions. I enjoy exploring the intersection of technology and creativity.</p>
+<a class="btn" href="#projects">Explore my work</a>
+<a class="btn secondary" href="#contact">Let's connect</a>
+</header>
+
+<section id="about">
+<h2>About Me</h2>
+<p class="subtitle">Curious by nature. Driven by ideas. Always learning.</p>
+<div class="card">
+<p>I'm pursuing a B.E. in Computer Engineering at Sinhagad Institute of Technology, Lonavala. Beyond academics, I actively explore entrepreneurship, public relations, marketing, student engagement and technology-driven ideas. I believe in learning by doing, taking initiative and creating opportunities rather than waiting for them.</p>
+</div>
+</section>
+
+<section id="projects">
+<h2>Projects & Ideas</h2>
+<p class="subtitle">Some things I've worked on and ideas I'm exploring.</p>
+<div class="grid">
+<div class="card">
+<div class="label">Engineering</div>
+<h3>ESP32 PID Robot</h3>
+<p>A robotics project exploring embedded systems and PID-based control. Add your technical implementation, role and project repository link.</p>
+</div>
+<div class="card">
+<div class="label">AI & Innovation</div>
+<h3>AI Career Guidance</h3>
+<p>Exploring how AI can help students understand career pathways and discover relevant opportunities.</p>
+</div>
+<div class="card">
+<div class="label">Entrepreneurship</div>
+<h3>Cafique</h3>
+<p>A cafe discovery concept focused on helping people explore cafes through ambience, menus, reviews and useful information.</p>
+</div>
+<div class="card">
+<div class="label">Innovation</div>
+<h3>Future Ideas</h3>
+<p>Exploring technology, AI and solutions that can solve real-world problems.</p>
+</div>
+</div>
+</section>
+
+<section id="experience">
+<h2>Leadership & Experience</h2>
+<p class="subtitle">Taking initiative, creating impact and growing through experiences.</p>
+<div class="timeline">
+<div>
+<div class="label">Campus Leadership</div>
+<h3>PR & Marketing Head — SIT IIC</h3>
+<p>Contributed to public relations, social media, recruitment outreach, event promotion, documentation and workshop coordination.</p>
+</div>
+<div>
+<div class="label">Entrepreneurship</div>
+<h3>Campus Ambassador — E-Cell IIT Bombay</h3>
+<p>Engaged with student entrepreneurship initiatives and opportunities within the campus innovation ecosystem.</p>
+</div>
+<div>
+<div class="label">Innovation</div>
+<h3>Team INNOVX — NEC</h3>
+<p>Participated in an entrepreneurship-focused initiative associated with E-Cell IIT Bombay.</p>
+</div>
+<div>
+<div class="label">Achievement</div>
+<h3>Runner-up — Kalpataru Automation</h3>
+<p>Recognized in an automation-focused competition.</p>
+</div>
+</div>
+</section>
+
+<section id="skills">
+<h2>Skills & Interests</h2>
+<p class="subtitle">A combination of technical curiosity and creative thinking.</p>
+<div class="skills">
+<span class="skill">C Programming</span>
+<span class="skill">Python — Learning</span>
+<span class="skill">Embedded Systems</span>
+<span class="skill">Content Creation</span>
+<span class="skill">Social Media</span>
+<span class="skill">Public Relations</span>
+<span class="skill">Event Coordination</span>
+<span class="skill">Technical Documentation</span>
+<span class="skill">Entrepreneurship</span>
+</div>
+</section>
+
+<section id="contact">
+<div class="contact">
+<div class="tag">Let's connect</div>
+<h2>Have an idea or opportunity?</h2>
+<p class="description">I'm open to internships, collaborations and opportunities to learn, build and create.</p>
+<a class="btn" href="mailto:preranadhabe@gmail.com">Email Me</a>
+<a class="btn secondary" href="https://github.com/PreranaDhabe" target="_blank">GitHub</a>
+<a class="btn secondary" href="https://www.linkedin.com/" target="_blank">LinkedIn — Add Profile</a>
+</div>
+</section>
+</div>
+<footer>© 2026 Prerana Dhabe. Built with curiosity and ambition.</footer>
+</body>
+</html>
